@@ -26,3 +26,4 @@ We adapted the original modbus library and created a lightweight version of it. 
     0. We may consider going next level with a yaml config file instead.
 1. Contrib flow and guidelines
 1. install signal handlers for mqtt logoff and signaling.
+# consumer-builds replay: floating paho.mqtt.c master
